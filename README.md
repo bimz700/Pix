@@ -1,16 +1,16 @@
 Hack Pix pada WIFI yang Rentan
 Catatan: Saya tidak bertanggung jawab atas kerugian/kerusakan apa pun yang disebabkan oleh tindakan apa pun yang Anda lakukan. DWYOR
 
-Menginstal Persyaratan 
-pkg update
-pkg upgrade
-pkg install git
-pkg install root-repo
-pkg install tsu
-pkg install wget
-pkg install python-pip
-pkg install openssl-tool
-pkg install wpa-supplicant pixiewps iw
+'Menginstal Persyaratan'
+'pkg update'
+'pkg upgrade'
+'pkg install git'
+'pkg install root-repo'
+'pkg install tsu'
+'pkg install wget'
+'pkg install python-pip'
+'pkg install openssl-tool'
+'pkg install wpa-supplicant pixiewps iw'
  
 openssl
 
