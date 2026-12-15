@@ -27,7 +27,6 @@ pkg install git
 pkg install root-repo
 pkg install tsu
 pkg install wget
-pkg install python-pip
 pkg install openssl-tool
 pkg install wpa-supplicant pixiewps iw 
 ```
@@ -35,7 +34,7 @@ pkg install wpa-supplicant pixiewps iw
 ### 3. Install dependensi Python
 
 ```bash
-pip install --upgrade pip
+pkg install python-pip
 pip install wcwidth
 ```
 
