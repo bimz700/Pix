@@ -23,7 +23,13 @@ pkg upgrade
 ### 2. Install paket yang dibutuhkan
 
 ```bash
-pkg install git root-repo tsu wget python-pip openssl-tool wpa-supplicant pixiewps iw
+pkg install git
+pkg install root-repo
+pkg install tsu
+pkg install wget
+pkg install python-pip
+pkg install openssl-tool
+pkg install wpa-supplicant pixiewps iw 
 ```
 
 ### 3. Install dependensi Python
